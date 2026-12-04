@@ -1,0 +1,39 @@
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\direct_q1_17\vec_in.hex / _exp.hex (clamped 18483, saturated 0)
+direct_q1_17/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+direct_q1_17/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321616 vectors to .\sim_out\l2_exact\mappoints\direct_w13_q1_17\vec_in.hex / _exp.hex (clamped 9, saturated 0)
+direct_w13_q1_17/rtl: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+direct_w13_q1_17/netlist: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\direct_w14_q1_18\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+direct_w14_q1_18/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+direct_w14_q1_18/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\direct_w14_q1_17\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+direct_w14_q1_17/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+direct_w14_q1_17/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\ss_m6_h\vec_in.hex / _exp.hex (clamped 18483, saturated 0)
+ss_m6_h/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+ss_m6_h/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\ss_m7_h\vec_in.hex / _exp.hex (clamped 18483, saturated 0)
+ss_m7_h/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+ss_m7_h/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321616 vectors to .\sim_out\l2_exact\mappoints\ss_w13_m5_h\vec_in.hex / _exp.hex (clamped 9, saturated 0)
+ss_w13_m5_h/rtl: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+ss_w13_m5_h/netlist: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+wrote 321616 vectors to .\sim_out\l2_exact\mappoints\ss_w13_m6_h\vec_in.hex / _exp.hex (clamped 9, saturated 0)
+ss_w13_m6_h/rtl: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+ss_w13_m6_h/netlist: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+wrote 321616 vectors to .\sim_out\l2_exact\mappoints\ss_w13_m7_h\vec_in.hex / _exp.hex (clamped 9, saturated 0)
+ss_w13_m7_h/rtl: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+ss_w13_m7_h/netlist: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+wrote 321616 vectors to .\sim_out\l2_exact\mappoints\ss_w13_m8_h\vec_in.hex / _exp.hex (clamped 9, saturated 0)
+ss_w13_m8_h/rtl: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+ss_w13_m8_h/netlist: RESULT PASS: 321616/321616 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\ss_w14_m5_h\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ss_w14_m5_h/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+ss_w14_m5_h/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\ss_w14_m6_h\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ss_w14_m6_h/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+ss_w14_m6_h/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+wrote 321612 vectors to .\sim_out\l2_exact\mappoints\ss_w14_m7_h\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ss_w14_m7_h/rtl: RESULT PASS: 321612/321612 vectors checked, 0 mismatches
+ss_w14_m7_h/netlist: RESULT PASS: 321612/321612 vectors checked, 0 mismatches

@@ -1,0 +1,56 @@
+{
+  "BTC-PERPETUAL": {
+    "days": 12,
+    "pairs": 132,
+    "pairs_transfer": 112,
+    "test_clamp_pct_median": 0.0319,
+    "test_clamp_pct_max": 12.0955,
+    "w_drift_hist": {
+      "-1": 24,
+      "0": 76,
+      "1": 32
+    },
+    "k_values": [
+      5,
+      6
+    ],
+    "rule_w_values": [
+      11,
+      12
+    ],
+    "rule_eq_knee": 8,
+    "rule_eq_wlo_w": 12,
+    "rule_f_minus_wlo_f_hist": {
+      "0": 5,
+      "1": 7
+    }
+  },
+  "ETH-PERPETUAL": {
+    "days": 12,
+    "pairs": 132,
+    "pairs_transfer": 123,
+    "test_clamp_pct_median": 0.0361,
+    "test_clamp_pct_max": 20.697,
+    "w_drift_hist": {
+      "-2": 1,
+      "-1": 20,
+      "0": 101,
+      "1": 10
+    },
+    "k_values": [
+      6,
+      7,
+      8
+    ],
+    "rule_w_values": [
+      11,
+      12
+    ],
+    "rule_eq_knee": 12,
+    "rule_eq_wlo_w": 12,
+    "rule_f_minus_wlo_f_hist": {
+      "0": 2,
+      "1": 10
+    }
+  }
+}

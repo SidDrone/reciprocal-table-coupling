@@ -1,0 +1,10 @@
+kernel,scene,pixels,clamp_pct,mae_in_lsb,max_in_lsb,mae_all_lsb
+shared_w13,Geneva,3961898,0.1193,84.973,429.5,85.916
+stored_w13_m6,Geneva,3961898,0.1193,65.365,244.1,66.331
+shared_w14,semiarid_spain,3939084,0.0001,18.211,181.7,18.211
+stored_w14_m7,semiarid_spain,3939084,0.0001,9.945,95.2,9.945
+stored_w14_m6,semiarid_spain,3939084,0.0001,19.872,189.7,19.872
+clz_on_geneva,Geneva,3961898,0.1193,14.941,55.4,14.931
+clz_on_spain,semiarid_spain,3939084,0.0001,5.039,46.6,5.039
+seg_on_geneva,Geneva,3961898,0.1193,18.85,71.7,18.834
+seg_on_spain,semiarid_spain,3939084,0.0001,5.614,58.3,5.614

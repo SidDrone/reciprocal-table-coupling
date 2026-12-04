@@ -1,0 +1,16 @@
+# RTL (scripts/sim_l2_seg_exact.sh)
+simulator: xsim
+m=10 frac=17: wrote 1024 x 18-bit entries to data\recip_lut_l2_seg_m10_q1_17.hex (prefix of the direct table: yes)
+m=11 frac=17: wrote 2048 x 18-bit entries to data\recip_lut_l2_seg_m11_q1_17.hex (prefix of the direct table: yes)
+m12_g2: RESULT PASS: 362538/362538 vectors checked, 0 mismatches, 43052 coarse, pipeline depth 5 (M=12 G=2 NSEG=2 F=17)
+m11_g3: RESULT PASS: 362538/362538 vectors checked, 0 mismatches, 99520 coarse, pipeline depth 5 (M=11 G=3 NSEG=2 F=17)
+m11_g1: RESULT PASS: 362566/362566 vectors checked, 0 mismatches, 99548 coarse, pipeline depth 5 (M=11 G=1 NSEG=4 F=17)
+m10_g4: RESULT PASS: 362538/362538 vectors checked, 0 mismatches, 270805 coarse, pipeline depth 5 (M=10 G=4 NSEG=2 F=17)
+m10_g2: RESULT PASS: 362559/362559 vectors checked, 0 mismatches, 270826 coarse, pipeline depth 5 (M=10 G=2 NSEG=3 F=17)
+# routed netlist (scripts/sim_l2_seg_netlist.sh)
+seg_m12_g2: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 43052 coarse
+seg_m11_g3: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 99520 coarse
+seg_m11_g1: RESULT PASS: 362566/362566 vectors checked on the routed netlist, 0 mismatches, 99548 coarse
+seg_m10_g4: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 270805 coarse
+seg_m10_g2: RESULT PASS: 362559/362559 vectors checked on the routed netlist, 0 mismatches, 270826 coarse
+ctl_m10_g4_q16: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 270805 coarse

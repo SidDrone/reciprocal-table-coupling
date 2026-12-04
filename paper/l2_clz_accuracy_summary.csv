@@ -1,0 +1,6 @@
+metric,value,detail
+denom_range,1..10230,"All possible post-ingestion L2 denominators (5 bid + 5 ask, 10-bit depths)."
+mean_abs_recip_error_q22,1.371,Mean absolute reciprocal error in the CLZ internal Q2.22 domain.
+max_abs_recip_error_q22,16,worst_denom=513 clz=8192 true=8176
+mean_abs_one_sided_obi_error_q14,20.316,Mean absolute error on the one-sided OBI=+1 sanity case after Q2.14 conversion.
+max_abs_one_sided_obi_error_q14,73,worst_denom=8511 clz_obi=16457 true_obi=16384 clz_recip_q14=2 true_recip_q14=2

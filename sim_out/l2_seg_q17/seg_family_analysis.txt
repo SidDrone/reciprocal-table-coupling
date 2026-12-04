@@ -1,0 +1,72 @@
+check: segment 0 of every segmented point equals the rule's shared Q1.17 path bit for bit
+
+Part 1 - reciprocal relative error, EXACT over every d in 1..10230
+
+  design                                              table BRAM18  max |rel|     bound       covers
+  shared w=12 Q1.17 (rule)                          4096x18      4    0.01538   0.01562 d<=4095 CLAMP
+  shared w=14 Q1.17 (worst-case range)             16384x18     16    0.03703   0.06250     d<=10230
+  shared w=14 Q1.18 (worst-case range)             16384x19     19    0.01884   0.03125     d<=10230
+  seg m=12 g=2 (rule's table, clamp -> shift)       4096x18      4    0.01538   0.01660     d<=10230
+  seg m=11 g=3 (two segments)                       2048x18      2    0.00769   0.01172     d<=10230
+  seg m=11 g=1 (four segments)                      2048x18      2    0.00806   0.00879     d<=10230
+  seg m=10 g=4 (two segments)                       1024x18      1    0.01465   0.01953     d<=10230
+  seg m=10 g=2 (three segments)                     1024x18      1    0.00461   0.00781     d<=10230
+  seg m=10 g=1 (five segments)                      1024x18      1    0.00474   0.00586     d<=10230
+  CLZ-normalized, 8-bit mantissa (RTL mirror)        256x24 0 (LUT)    0.00445         -     d<=10230
+
+  bound = 2^(m-f-1) + 2^-(m-g); for the shared rows only the first term (no coarse segment).
+  BRAM18 = bit-count model, table only (kernel scope; Vivado's measured counts can exceed it
+  on deep tables, EXP-104). The shared w=12 row clamps and holds above d = 4095.
+
+Part 2 - redundancy of a direct table and the memory floor
+
+  shared w=12 Q1.17: 692 distinct entries among the 4095 addressable ones (16.9%)
+  shared w=14 Q1.17: 711 distinct entries among the 10230 addressable ones (7.0%)
+  shared w=14 Q1.18: 998 distinct entries among the 10230 addressable ones (9.8%)
+
+    target delta   min distinct values, d<=4095   d<=10230
+    2^-5 = 3.12%                             97        112
+    2^-6 = 1.56%                            173        203
+    2^-7 = 0.78%                            303        361
+    2^-8 = 0.39%                            519        635
+
+  (exact minimum over ANY table scheme: each stored value serves a ratio-(1+d)/(1-d) run of
+   denominators. Direct indexing spends one entry per denominator instead.)
+
+Part 3 - output error vs exact unclamped division (Q2.14 units; 16384 = 1.0)
+
+  path                                           | one-sided, all d: max  d<=4095: max | random books: MAE      max
+  shared w=12 Q1.17 (rule, clamps)               |                5518.5         252.0 |            572.59   4811.6
+  stored m=6 (equal delta, clamps)               |                5518.5         252.0 |            572.59   4811.6
+  stored m=7 (equal MAE, clamps)                 |                5518.5         126.0 |            571.04   4811.6
+  seg m=12 g=2 (rule's table, clamp -> shift)    |                 252.0         252.0 |              8.23    195.9
+  seg m=11 g=3 (two segments)                    |                 126.0         126.0 |              3.47     47.7
+  seg m=11 g=1 (four segments)                   |                 130.0         130.0 |              6.69     87.9
+  seg m=10 g=4 (two segments)                    |                 240.0         240.0 |              4.02     77.8
+  seg m=10 g=2 (three segments)                  |                  76.0          76.0 |              3.86     53.6
+  seg m=10 g=1 (five segments)                   |                  76.0          76.0 |              3.66     53.6
+  CLZ-normalized (RTL mirror)                    |                  67.0          58.0 |              4.02     42.2
+  divider (truncating, exact contract)           |                   1.0           0.0 |              0.50      1.0
+
+  one-sided = for each d, the largest |numer| a 5-level book admits (both signs): worst
+  absolute error per denominator. Random books are uniform per-level volumes, NOT a workload:
+  their denominators concentrate near 5115, where the w=12 tables clamp.
+
+  tick_data_full_aapl_lobster_2012-06-21.csv: 301587 ticks, 1261 with d > 4095 (0.418%); EXP-088 basis (tuned thresholds, BUF_N = 16, no regime gate)
+
+  path                                            MAE in  MAE all  p99 all  max all  stateful flips
+  shared w=12 Q1.17 (rule, clamps)                 15.00    17.71     96.4   4569.7         0.0912%
+  stored m=6 (equal delta, clamps)                 29.07    31.72    139.0   4569.7         0.1230%
+  stored m=7 (equal MAE, clamps)                   14.49    17.20     69.1   4569.7         0.0855%
+  seg m=12 g=2 (rule's table, clamp -> shift)      15.00    14.98     87.4    184.8         0.0517%
+  seg m=11 g=3 (two segments)                      11.45    11.43     60.3    112.9         0.0448%
+  seg m=11 g=1 (four segments)                     12.44    12.43     62.1    112.9         0.0464%
+  seg m=10 g=4 (two segments)                      19.23    19.18     98.8    222.0         0.1555%
+  seg m=10 g=2 (three segments)                     6.81     6.81     32.0     59.9         0.0371%
+  seg m=10 g=1 (five segments)                      7.49     7.48     34.2     62.3         0.0272%
+  CLZ-normalized (RTL mirror)                       5.47     5.48     27.4     52.4         0.0477%
+  divider (truncating, exact contract)              0.50     0.50      1.0      1.0         0.0027%
+
+  'MAE in' = ticks with d <= 4095, the Table II basis (EXP-104: shared Q1.17 15.00 / 0.0912%,
+  stored m=6 29.07 / 0.123%, m=7 14.49 / 0.0855%; CLZ 5.47 / 0.048%). The shared and stored rows
+  clamp above 4095; the segmented and CLZ rows do not.

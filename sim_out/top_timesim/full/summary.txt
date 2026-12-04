@@ -1,0 +1,14 @@
+== stage full: full-rate 321612, paced 321612 ==
+q14/rtl: DONE cycles=1942307 buy=5419 sell=4496 hold=460778 bad_regime_cycles=41238; timing violations: 0 (hard-block artifact class: 0; other: 0)
+q14/slow: DONE cycles=1942307 buy=5419 sell=4496 hold=460778 bad_regime_cycles=41238; timing violations: 710754 (hard-block artifact class: 710754; other: 0)
+q14/slow vs rtl: IDENTICAL
+q14/fast: DONE cycles=1942307 buy=5419 sell=4496 hold=460778 bad_regime_cycles=41238; timing violations: 143668 (hard-block artifact class: 143668; other: 0)
+q14/fast vs rtl: IDENTICAL
+q14 paced-phase stage latencies (netlist, slow corner), cycles: {'ingress->feature': {5: 320355}, 'feature->buf': {2: 320354}, 'buf->decision': {1: 250700}}
+q16/rtl: DONE cycles=1942307 buy=5474 sell=4525 hold=460474 bad_regime_cycles=41238; timing violations: 0 (hard-block artifact class: 0; other: 0)
+q16/slow: DONE cycles=1942307 buy=5474 sell=4525 hold=460474 bad_regime_cycles=41238; timing violations: 710754 (hard-block artifact class: 710754; other: 0)
+q16/slow vs rtl: IDENTICAL
+q16/fast: DONE cycles=1942307 buy=5474 sell=4525 hold=460474 bad_regime_cycles=41238; timing violations: 166123 (hard-block artifact class: 166123; other: 0)
+q16/fast vs rtl: IDENTICAL
+q16 paced-phase stage latencies (netlist, slow corner), cycles: {'ingress->feature': {5: 320355}, 'feature->buf': {2: 320354}, 'buf->decision': {1: 250764}}
+stage full: PASS

@@ -1,0 +1,8 @@
+point,top,wns_ns,est_fmax_mhz,timing_met,slice_lut,lut_prim,ff_prim,dsp,ramb18,ramb36,bram18_equiv
+kernel_direct_q1_17,feature_unit_l2_kernel,2.266,174.4,1,102,165,46,1,0,2,4
+seg_m12_g2,feature_unit_l2_seg_kernel,2.417,179.1,1,112,182,60,1,0,2,4
+seg_m11_g3,feature_unit_l2_seg_kernel,2.520,182.5,1,116,184,60,1,0,1,2
+seg_m11_g1,feature_unit_l2_seg_kernel,2.085,169.1,1,129,194,61,1,0,1,2
+seg_m10_g4,feature_unit_l2_seg_kernel,2.716,189.3,1,119,184,60,1,1,0,1
+seg_m10_g2,feature_unit_l2_seg_kernel,2.440,179.9,1,124,186,61,1,1,0,1
+ctl_m10_g4_q16,feature_unit_l2_seg_kernel,2.786,191.8,1,119,186,60,1,1,0,1

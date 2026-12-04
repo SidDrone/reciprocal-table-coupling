@@ -1,0 +1,6 @@
+ndvi_seg/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+clz_post/rtl: RESULT PASS: 362770/362770 vectors checked, 0 mismatches, 0 coarse
+clz_post/xc7z020clg400-1: RESULT PASS: 362770/362770 vectors checked, 0 mismatches, 0 coarse

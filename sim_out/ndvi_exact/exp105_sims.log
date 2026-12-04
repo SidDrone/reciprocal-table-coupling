@@ -1,0 +1,34 @@
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_shared_w13\vec_in.hex / _exp.hex (clamped 22198, saturated 11242)
+ndvi_shared_w13/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_shared_w13/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_shared_w13/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_shared_w13/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_shared_w14\vec_in.hex / _exp.hex (clamped 19421, saturated 4971)
+ndvi_shared_w14/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_shared_w14/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_shared_w14/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_stored_w13_m6\vec_in.hex / _exp.hex (clamped 22198, saturated 11242)
+ndvi_stored_w13_m6/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w13_m6/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w13_m6/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w13_m6/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_stored_w14_m6\vec_in.hex / _exp.hex (clamped 19421, saturated 4971)
+ndvi_stored_w14_m6/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m6/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m6/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m6/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_stored_w14_m7\vec_in.hex / _exp.hex (clamped 19421, saturated 4971)
+ndvi_stored_w14_m7/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m7/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m7/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_stored_w14_m7/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_clz\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ndvi_clz/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 420087 vectors to .\sim_out\ndvi_exact\ndvi_clz6\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ndvi_clz6/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz6/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz6/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_clz6/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches

@@ -1,0 +1,6 @@
+seg_m12_g2: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 43052 coarse
+seg_m11_g3: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 99520 coarse
+seg_m11_g1: RESULT PASS: 362566/362566 vectors checked on the routed netlist, 0 mismatches, 99548 coarse
+seg_m10_g4: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 270805 coarse
+seg_m10_g2: RESULT PASS: 362559/362559 vectors checked on the routed netlist, 0 mismatches, 270826 coarse
+ctl_m10_g4_q16: RESULT PASS: 362538/362538 vectors checked on the routed netlist, 0 mismatches, 270805 coarse

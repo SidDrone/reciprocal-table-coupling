@@ -1,0 +1,5 @@
+point,top,wns_ns,est_fmax_mhz,timing_met,lut_prim,ff_prim,dsp,ramb18,ramb36,bram18_equiv
+kernel_q14,feature_unit_l2_kernel,2.315,175.9,1,166,46,1,0,2,4
+kernel_q16,feature_unit_l2_kernel,2.445,180.0,1,167,46,1,0,2,4
+top_q14,top,1.973,165.9,1,282,242,1,1,2,5
+top_q16,top,1.793,161.1,1,283,242,1,1,2,5

@@ -1,0 +1,8 @@
+point,wns_ns,dsp_a_slack,dsp_a_from,dsp_b_slack,dsp_b_from,bram_addr_slack,bram_addr_from
+kernel_direct_q1_17,2.266,4.114,u_recip_lut/recip_reg_1/CLKARDCLK,3.801,u_feature_unit_l2/ask_total_s1_reg[1]/C,2.266,u_feature_unit_l2/bid_total_s1_reg[1]/C
+seg_m12_g2,2.417,4.112,u_recip_lut/recip_reg_1/CLKARDCLK,4.418,u_feature_unit_l2_seg/seg_s2_reg[0]/C,2.417,u_feature_unit_l2_seg/ask_total_s1_reg[0]/C
+seg_m11_g3,2.520,4.076,u_recip_lut/recip_reg/CLKARDCLK,4.904,u_feature_unit_l2_seg/seg_s2_reg[0]/C,2.520,u_feature_unit_l2_seg/ask_total_s1_reg[1]/C
+seg_m11_g1,2.085,4.083,u_recip_lut/recip_reg/CLKARDCLK,4.656,u_feature_unit_l2_seg/seg_s2_reg[1]/C,2.085,u_feature_unit_l2_seg/ask_total_s1_reg[0]/C
+seg_m10_g4,2.716,3.979,u_recip_lut/recip_reg/CLKARDCLK,4.799,u_feature_unit_l2_seg/seg_s2_reg[0]/C,2.716,u_feature_unit_l2_seg/ask_total_s1_reg[1]/C
+seg_m10_g2,2.440,4.068,u_recip_lut/recip_reg/CLKARDCLK,4.591,u_feature_unit_l2_seg/seg_s2_reg[0]/C,2.440,u_feature_unit_l2_seg/ask_total_s1_reg[0]/C
+ctl_m10_g4_q16,2.786,4.073,u_recip_lut/recip_reg/CLKARDCLK,4.632,u_feature_unit_l2_seg/numer_s2_reg[4]/C,2.786,u_feature_unit_l2_seg/bid_total_s1_reg[1]/C

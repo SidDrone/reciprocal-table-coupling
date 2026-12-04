@@ -1,0 +1,73 @@
+group,workload,metric,target,rule_w,old_w,old_f,old_bram18,new_w,new_f,new_bram18
+equities,AAPL,sqnr_db,30.0,12,12,15,4,12,15,4
+equities,AAPL,sqnr_db,40.0,12,13,16,8,13,16,8
+equities,AAPL,sqnr_db,50.0,12,13,18,10,13,18,10
+equities,AAPL,sqnr_db,60.0,12,,,,,,
+equities,AAPL,rel_p99,0.05,12,12,15,4,12,15,4
+equities,AAPL,rel_p99,0.02,12,12,16,4,12,16,4
+equities,AAPL,rel_p99,0.01,12,12,18,5,12,18,5
+equities,AAPL,rel_p99,0.005,12,13,18,10,13,18,10
+equities,AMZN,sqnr_db,30.0,12,12,14,4,12,14,4
+equities,AMZN,sqnr_db,40.0,12,12,16,4,12,16,4
+equities,AMZN,sqnr_db,50.0,12,12,18,5,12,18,5
+equities,AMZN,sqnr_db,60.0,12,,,,,,
+equities,AMZN,rel_p99,0.05,12,12,15,4,12,15,4
+equities,AMZN,rel_p99,0.02,12,12,16,4,12,16,4
+equities,AMZN,rel_p99,0.01,12,12,17,5,12,17,4
+equities,AMZN,rel_p99,0.005,12,12,18,5,12,18,5
+equities,GOOG,sqnr_db,30.0,12,12,14,4,12,14,4
+equities,GOOG,sqnr_db,40.0,12,12,16,4,12,16,4
+equities,GOOG,sqnr_db,50.0,12,12,17,5,12,17,4
+equities,GOOG,sqnr_db,60.0,12,,,,,,
+equities,GOOG,rel_p99,0.05,12,12,15,4,12,15,4
+equities,GOOG,rel_p99,0.02,12,12,16,4,12,16,4
+equities,GOOG,rel_p99,0.01,12,12,17,5,12,17,4
+equities,GOOG,rel_p99,0.005,12,12,18,5,12,18,5
+NDVI,Geneva,sqnr_db,30.0,13,13,16,8,13,16,8
+NDVI,Geneva,sqnr_db,40.0,13,13,17,10,13,17,8
+NDVI,Geneva,sqnr_db,50.0,13,,,,,,
+NDVI,Geneva,sqnr_db,60.0,13,,,,,,
+NDVI,Geneva,rel_p99,0.05,13,13,16,8,13,16,8
+NDVI,Geneva,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,Geneva,rel_p99,0.01,13,13,18,10,13,18,10
+NDVI,Geneva,rel_p99,0.005,13,,,,,,
+NDVI,Sahara,sqnr_db,30.0,14,,,,,,
+NDVI,Sahara,sqnr_db,40.0,14,,,,,,
+NDVI,Sahara,sqnr_db,50.0,14,,,,,,
+NDVI,Sahara,sqnr_db,60.0,14,,,,,,
+NDVI,Sahara,rel_p99,0.05,14,14,17,19,14,17,16
+NDVI,Sahara,rel_p99,0.02,14,14,18,20,14,18,19
+NDVI,Sahara,rel_p99,0.01,14,,,,,,
+NDVI,Sahara,rel_p99,0.005,14,,,,,,
+NDVI,corn_belt_iowa,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,boreal_finland,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,semiarid_spain,rel_p99,0.02,14,13,18,10,13,18,10
+NDVI,urban_paris,rel_p99,0.02,13,13,18,10,13,18,10
+NDVI,wetland_wadden,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,rainforest_amazon,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,savanna_kenya,rel_p99,0.02,13,13,17,10,13,17,8
+NDVI,desert_australia,rel_p99,0.02,13,13,18,10,13,18,10
+crypto,BTC 2024-01-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-02-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,BTC 2024-03-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-04-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-05-01,rel_p99,0.02,11,11,15,2,11,15,2
+crypto,BTC 2024-06-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,BTC 2024-07-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-08-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-09-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,BTC 2024-10-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,BTC 2024-11-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,BTC 2024-12-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,ETH 2024-01-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-02-01,rel_p99,0.02,12,12,17,5,12,17,4
+crypto,ETH 2024-03-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-04-01,rel_p99,0.02,11,11,16,2,11,16,2
+crypto,ETH 2024-05-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-06-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-07-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-08-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-09-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-10-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-11-01,rel_p99,0.02,12,12,16,4,12,16,4
+crypto,ETH 2024-12-01,rel_p99,0.02,12,12,16,4,12,16,4

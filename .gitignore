@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.Xil/
+*.jou
+*.pb
+xsim.dir/
+vivado*.log
+data/external/
+data/lobster_*/
+data/LOBSTER_*.zip
+data/tick_data_full_*.csv
+sim_out/**/vec_*.hex

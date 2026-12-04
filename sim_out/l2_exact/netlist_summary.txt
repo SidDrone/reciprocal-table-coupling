@@ -1,0 +1,2 @@
+kernel_q14: RESULT PASS: 321612/321612 vectors checked on the routed netlist, 0 mismatches
+kernel_q16: RESULT PASS: 321612/321612 vectors checked on the routed netlist, 0 mismatches

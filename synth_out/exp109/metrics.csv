@@ -1,0 +1,7 @@
+part,point,top,fit,wns_ns,est_fmax_mhz,timing_met,slice_lut,lut_prim,ff_prim,dsp,ramb18,ramb36,bram18_equiv,note
+xc7z020clg400-1,ndvi_seg,ndvi_seg_kernel,1,1.377,151.0,1,130,160,102,1,1,0,1,
+xc7s6cpga196-1,ndvi_seg,ndvi_seg_kernel,1,1.390,151.3,1,130,160,106,1,1,0,1,
+xc7s15cpga196-1,ndvi_seg,ndvi_seg_kernel,1,1.390,151.3,1,130,160,106,1,1,0,1,
+xc7z020clg400-1,clz_post,feature_unit_l2_clz_post_kernel,1,0.427,132.0,1,199,261,98,1,0,0,0,
+xc7s6cpga196-1,ref_ndvi_stored_w14_m7,ndvi_stored_kernel,1,0.422,132.0,1,131,168,58,1,0,5,10,
+xc7z020clg400-1,ref_kernel_direct_q1_17,feature_unit_l2_kernel,1,2.266,174.4,1,102,165,46,1,0,2,4,

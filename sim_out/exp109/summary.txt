@@ -1,0 +1,10 @@
+wrote 420087 vectors to .\sim_out\exp109\ndvi_seg\vec_in.hex / _exp.hex (clamped 0, saturated 0)
+ndvi_seg/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+wrote 362770 vectors to .\sim_out\exp109\clz_post\vec_in.hex / _exp.hex (saturated 0; AAPL ticks: 301587)
+clz_post/rtl: RESULT PASS: 362770/362770 vectors checked, 0 mismatches, 0 coarse
+ndvi_seg/rtl: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7s15cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7s6cpga196-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+ndvi_seg/xc7z020clg400-1: RESULT PASS: 420087/420087 vectors checked, 0 mismatches
+clz_post/rtl: RESULT PASS: 362770/362770 vectors checked, 0 mismatches, 0 coarse
+clz_post/xc7z020clg400-1: RESULT PASS: 362770/362770 vectors checked, 0 mismatches, 0 coarse

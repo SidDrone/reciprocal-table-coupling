@@ -70,4 +70,5 @@ Scripts that need these inputs expect them at the paths noted in each script's h
 
 ## License
 
-To be added. Until a license file is present, all rights are reserved by the authors.
+MIT; see [`LICENSE`](LICENSE). The license covers the code, RTL and result files in this
+repository, not the third-party input data listed above, which keeps its own terms.
